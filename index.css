@@ -1,0 +1,138 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  height: 100vh;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 80px;
+  margin-right: 80px;
+  padding-top: 20px;
+}
+.brand-logo{
+  font-family: 'Roboto', sans-serif;
+  color: #42A7C3;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 38px;
+}
+.links ul{
+  display: flex;
+  align-items: flex-start;
+  gap: 80px;
+}
+.links ul li{
+  list-style: none;
+}
+.links ul li a{
+  text-decoration: none;
+  color: black;
+  font-family: "Lato" , sans-serif;
+  font-size: 16px;
+  font-style : normal;
+  color: #333;
+  line-height: 140%;
+}
+.sign-up_btn{
+  background-color: #FA8443;
+  padding: 12px 32px;
+  border-radius: 8px;
+  color: #ffff;
+  font-family: "Lato" , sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.hero-section{
+  display: flex;
+  margin-left: 80px;
+  margin-right: 80px;
+  gap: 26px;
+  margin-top: 40px;
+}
+.hero-description{
+  flex: 1;
+  padding-top: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.content .title{
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  line-height: 124.5%;
+  font-size: 38px;
+}
+.content .description{
+  font-size: 16px;
+  font-family: "Poppins" , sans-serif;
+  color: #333;
+  font-weight: 400;
+  letter-spacing: 0.323px;
+  opacity: 0.8;
+  line-height: 27px;
+}
+.access{
+  display: flex;
+  gap: 4px;
+}
+.acc-img img{
+  max-width: 100%;
+  object-fit: cover;
+  block-size: auto;
+}
+.illustration{
+  flex: 1;
+  align-self: flex-end;
+}
+.illustration img{
+  max-width: 100%;
+  block-size: auto;
+  object-fit: cover;
+}
+.popular{
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+.short-info{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.short-info h3{
+  color: #333;
+  font-size: 36px;
+  font-weight: 700;
+  font-family: "Lato" , sans-serif;
+  line-height: 140%;
+}
+.short-info p{
+  color: #333;
+  font-size : 16px;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  opacity: 0.8;
+}
+.tourist_card{
+  background: rgba(240,240,240,0.45);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  border-radius: 16px;
+  border: 1px solid #fff;
+}
